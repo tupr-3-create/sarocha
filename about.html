@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว | สโรชา มงคลโพธิ์</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Kanit', 'sans-serif'] } } } }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-b from-pink-50 via-white to-purple-50 text-gray-700 font-sans min-h-screen">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-purple-100">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-semibold text-lg text-purple-600">สโรชา<span class="text-pink-400">.</span>portfolio</a>
+      <nav class="hidden md:flex items-center gap-1 text-sm">
+        <a href="index.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-2 rounded-full bg-purple-100 text-purple-700 font-medium">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">ติดต่อ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden w-10 h-10 rounded-full bg-purple-100 text-purple-600 text-xl" aria-label="เปิดเมนู">☰</button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-purple-100 bg-white">
+      <nav class="flex flex-col px-4 py-2 text-sm">
+        <a href="index.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-3 rounded-xl bg-purple-100 text-purple-700 font-medium">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-12">
+    <div class="text-center mb-12">
+      <h1 class="text-4xl font-semibold text-purple-700">ประวัติส่วนตัว</h1>
+      <p class="mt-2 text-gray-500">รู้จักฉันให้มากขึ้น</p>
+    </div>
+
+    <!-- ===== ประวัติ + รูป ===== -->
+    <section class="grid md:grid-cols-5 gap-10 items-start">
+      <div class="md:col-span-2">
+        <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียน/รูปถ่ายของคุณ: images/about-study.jpg -->
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+             alt="บรรยากาศการเรียนของนักเรียน" class="w-full aspect-square object-cover rounded-3xl shadow-xl border-4 border-white">
+      </div>
+      <div class="md:col-span-3 space-y-6">
+        <div class="bg-white rounded-3xl p-6 border border-purple-100 shadow-sm">
+          <h2 class="text-xl font-medium text-purple-700 mb-3">👩‍🎓 ข้อมูลส่วนตัว</h2>
+          <dl class="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+            <div><dt class="text-gray-400">ชื่อ-นามสกุล</dt><dd class="font-medium">สโรชา มงคลโพธิ์</dd></div>
+            <div><dt class="text-gray-400">ชื่อเล่น</dt><dd class="font-medium">โรชา (ตัวอย่าง)</dd></div>
+            <div><dt class="text-gray-400">โรงเรียน</dt><dd class="font-medium">เตรียมอุดมศึกษาพัฒนาการ รัชดา</dd></div>
+            <div><dt class="text-gray-400">ระดับชั้น</dt><dd class="font-medium">มัธยมศึกษาปีที่ 6</dd></div>
+            <div><dt class="text-gray-400">คณะ/สาขาเป้าหมาย</dt><dd class="font-medium">นิเทศศาสตร์ (ตัวอย่าง — แก้ไขได้)</dd></div>
+            <div><dt class="text-gray-400">งานอดิเรก</dt><dd class="font-medium">ถ่ายภาพ, เขียนบล็อก, ฟังพอดแคสต์</dd></div>
+          </dl>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-4">
+          <!-- แก้ค่า GPAX ตามจริง -->
+          <div class="sm:col-span-1 rounded-3xl p-6 text-center bg-gradient-to-br from-pink-200 to-purple-200 shadow-sm">
+            <p class="text-sm text-purple-700">เกรดเฉลี่ยสะสม (GPAX)</p>
+            <p class="text-5xl font-semibold text-purple-800 mt-1">3.85</p>
+            <p class="text-xs text-purple-600 mt-1">ตัวอย่าง · ถึง ม.5 เทอม 2</p>
+          </div>
+          <div class="sm:col-span-2 bg-white rounded-3xl p-6 border border-purple-100 shadow-sm">
+            <h3 class="font-medium text-purple-700 mb-3">📚 ประวัติการศึกษา</h3>
+            <ul class="space-y-3 text-sm">
+              <li class="flex gap-3"><span class="w-2 h-2 mt-2 rounded-full bg-pink-400 shrink-0"></span><span><b>2567 – ปัจจุบัน</b> · ม.ปลาย แผนการเรียนศิลป์-ภาษา (ตัวอย่าง)<br><span class="text-gray-500">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</span></span></li>
+              <li class="flex gap-3"><span class="w-2 h-2 mt-2 rounded-full bg-purple-400 shrink-0"></span><span><b>2564 – 2566</b> · ม.ต้น<br><span class="text-gray-500">โรงเรียนเดิมของคุณ (แก้ไขได้)</span></span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Statement of Purpose ===== -->
+    <section class="mt-14 bg-white rounded-3xl p-8 md:p-10 border border-pink-100 shadow-sm">
+      <h2 class="text-2xl font-semibold text-purple-700 mb-4">✍️ Statement of Purpose</h2>
+      <div class="space-y-4 leading-relaxed text-gray-600">
+        <p>ฉันเชื่อว่า “เรื่องเล่าที่ดี” สามารถเปลี่ยนมุมมองของคนได้ ตั้งแต่ ม.ต้น ฉันเริ่มเขียนบล็อกและถ่ายภาพเล่าเรื่องรอบตัว จนพบว่าการสื่อสารที่เข้าใจผู้รับสารอย่างแท้จริงคือพลังสำคัญของสังคมยุคดิจิทัล</p>
+        <p>ในช่วง ม.ปลาย ฉันได้ทำงานวิจัยพฤติกรรมการใช้โซเชียลมีเดีย ออกแบบสื่อรณรงค์ และนำทีมทำกิจกรรมจิตอาสา ซึ่งทำให้ฉันได้ฝึกคิดวิเคราะห์ ทำงานเป็นทีม และรับผิดชอบต่อผลลัพธ์ของงาน</p>
+        <p>ฉันจึงตั้งใจศึกษาต่อในสาขาที่ผสมผสานความคิดสร้างสรรค์เข้ากับข้อมูลและการวางกลยุทธ์ เพื่อสร้างสื่อที่มีคุณค่าและเป็นประโยชน์ต่อสังคมในอนาคต</p>
+        <p class="text-xs text-pink-400">* ข้อความนี้เป็นตัวอย่าง กรุณาแก้ไขให้เป็นเรื่องราวของคุณเอง</p>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="mt-14">
+      <h2 class="text-2xl font-semibold text-purple-700 mb-6 text-center">ทักษะความสามารถ</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <div class="bg-white rounded-2xl p-5 border border-purple-100 shadow-sm">
+          <div class="flex items-center gap-3"><span class="w-12 h-12 rounded-2xl bg-purple-100 flex items-center justify-center text-2xl">🎤</span><div><h3 class="font-medium">การสื่อสารและการนำเสนอ</h3><p class="text-xs text-gray-400">พิธีกร, พูดหน้าชั้น</p></div></div>
+          <div class="mt-4 h-2 rounded-full bg-purple-100"><div class="h-2 rounded-full bg-gradient-to-r from-pink-400 to-purple-400" style="width:90%"></div></div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-purple-100 shadow-sm">
+          <div class="flex items-center gap-3"><span class="w-12 h-12 rounded-2xl bg-pink-100 flex items-center justify-center text-2xl">🌏</span><div><h3 class="font-medium">ภาษาอังกฤษ</h3><p class="text-xs text-gray-400">IELTS 7.0 (ตัวอย่าง)</p></div></div>
+          <div class="mt-4 h-2 rounded-full bg-purple-100"><div class="h-2 rounded-full bg-gradient-to-r from-pink-400 to-purple-400" style="width:85%"></div></div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-purple-100 shadow-sm">
+          <div class="flex items-center gap-3"><span class="w-12 h-12 rounded-2xl bg-purple-100 flex items-center justify-center text-2xl">🎨</span><div><h3 class="font-medium">ออกแบบกราฟิก</h3><p class="text-xs text-gray-400">Canva, Photoshop, Figma</p></div></div>
+          <div class="mt-4 h-2 rounded-full bg-purple-100"><div class="h-2 rounded-full bg-gradient-to-r from-pink-400 to-purple-400" style="width:80%"></div></div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-purple-100 shadow-sm">
+          <div class="flex items-center gap-3"><span class="w-12 h-12 rounded-2xl bg-pink-100 flex items-center justify-center text-2xl">📊</span><div><h3 class="font-medium">วิเคราะห์ข้อมูล</h3><p class="text-xs text-gray-400">Excel, Google Sheets</p></div></div>
+          <div class="mt-4 h-2 rounded-full bg-purple-100"><div class="h-2 rounded-full bg-gradient-to-r from-pink-400 to-purple-400" style="width:75%"></div></div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-purple-100 shadow-sm">
+          <div class="flex items-center gap-3"><span class="w-12 h-12 rounded-2xl bg-purple-100 flex items-center justify-center text-2xl">🤝</span><div><h3 class="font-medium">ภาวะผู้นำและการทำงานเป็นทีม</h3><p class="text-xs text-gray-400">ประธานชมรม, หัวหน้าโครงงาน</p></div></div>
+          <div class="mt-4 h-2 rounded-full bg-purple-100"><div class="h-2 rounded-full bg-gradient-to-r from-pink-400 to-purple-400" style="width:88%"></div></div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-purple-100 shadow-sm">
+          <div class="flex items-center gap-3"><span class="w-12 h-12 rounded-2xl bg-pink-100 flex items-center justify-center text-2xl">💻</span><div><h3 class="font-medium">เทคโนโลยีและเว็บเบื้องต้น</h3><p class="text-xs text-gray-400">HTML, CSS, ตัดต่อวิดีโอ</p></div></div>
+          <div class="mt-4 h-2 rounded-full bg-purple-100"><div class="h-2 rounded-full bg-gradient-to-r from-pink-400 to-purple-400" style="width:70%"></div></div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="mt-20 bg-gradient-to-r from-purple-100 to-pink-100 border-t border-purple-200">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-600">
+      <p>© 2026 สโรชา มงคลโพธิ์ · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <div class="flex flex-wrap justify-center gap-4 text-purple-600">
+        <a href="index.html" class="hover:text-pink-500">หน้าแรก</a>
+        <a href="about.html" class="hover:text-pink-500">ประวัติ</a>
+        <a href="projects.html" class="hover:text-pink-500">ผลงาน</a>
+        <a href="activities.html" class="hover:text-pink-500">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-pink-500">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+    document.addEventListener('error', (e) => {
+      const t = e.target;
+      if (t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = '1';
+        t.src = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbcfe8"/><stop offset="1" stop-color="#ddd6fe"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/></svg>');
+      }
+    }, true);
+  </script>
+</body>
+</html>

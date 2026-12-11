@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สโรชา มงคลโพธิ์ | Student Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Kanit', 'sans-serif'] } } } }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-b from-pink-50 via-white to-purple-50 text-gray-700 font-sans min-h-screen">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-purple-100">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-semibold text-lg text-purple-600">สโรชา<span class="text-pink-400">.</span>portfolio</a>
+      <nav class="hidden md:flex items-center gap-1 text-sm">
+        <a href="index.html" class="px-4 py-2 rounded-full bg-purple-100 text-purple-700 font-medium">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">ติดต่อ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden w-10 h-10 rounded-full bg-purple-100 text-purple-600 text-xl" aria-label="เปิดเมนู">☰</button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-purple-100 bg-white">
+      <nav class="flex flex-col px-4 py-2 text-sm">
+        <a href="index.html" class="px-4 py-3 rounded-xl bg-purple-100 text-purple-700 font-medium">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="relative overflow-hidden">
+      <div class="absolute -top-24 -left-24 w-80 h-80 bg-pink-200/50 rounded-full blur-3xl"></div>
+      <div class="absolute top-20 -right-24 w-96 h-96 bg-purple-200/60 rounded-full blur-3xl"></div>
+      <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+        <div class="order-2 md:order-1">
+          <span class="inline-block px-4 py-1 rounded-full bg-white/80 text-purple-500 text-sm border border-purple-200">Portfolio สำหรับ TCAS รอบ 1</span>
+          <h1 class="mt-5 text-4xl md:text-5xl font-semibold text-purple-700 leading-tight"><br>
+           <span class="text-pink-500">น.ส.สโรชา มงคลโพธิ์</span></h1>
+          <p class="mt-4 text-lg text-gray-600">นักเรียนชั้นมัธยมศึกษาปีที่ 6<br>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+          <!-- แก้ไขคณะ/สาขาเป้าหมายตรงนี้ -->
+          <p class="mt-3 inline-block px-4 py-2 rounded-2xl bg-gradient-to-r from-pink-100 to-purple-100 text-purple-700">
+            🎯 เป้าหมาย: คณะสัตวแพทย์           </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="projects.html" class="px-7 py-3 rounded-full bg-purple-400 hover:bg-purple-500 text-white shadow-lg shadow-purple-200 transition">ดูผลงานของฉัน</a>
+            <a href="contact.html" class="px-7 py-3 rounded-full bg-white border border-pink-300 text-pink-500 hover:bg-pink-50 transition">ติดต่อฉัน</a>
+          </div>
+        </div>
+        <div class="order-1 md:order-2 flex justify-center">
+          <div class="relative w-72 md:w-96">
+            <div class="absolute inset-0 translate-x-4 translate-y-4 rounded-[2.5rem] bg-gradient-to-br from-pink-300 to-purple-300"></div>
+            <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+            <img src="images/1780562378532.jpg"
+                 alt="รูปโปรไฟล์ สโรชา มงคลโพธิ์" class="relative w-full aspect-square object-cover rounded-[2.5rem] border-4 border-white shadow-xl">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HIGHLIGHT ================= -->
+    <section class="max-w-6xl mx-auto px-4 py-12">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-semibold text-purple-700">ผลงานเด่น</h2>
+        <p class="mt-2 text-gray-500">3 ชิ้นงานที่ภูมิใจที่สุด</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <a href="projects.html" class="group bg-white rounded-3xl overflow-hidden border border-purple-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+          <div class="overflow-hidden">
+            <!-- เปลี่ยนเป็นรูปปกผลงานเด่น 1: images/highlight-1.jpg -->
+            <img src="images/1796363562257.jpg"
+                 alt="งานวิจัยพฤติกรรมการใช้โซเชียลมีเดีย" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-5">
+            <span class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600">วิชาการ</span>
+            <h3 class="mt-3 font-medium text-lg text-gray-800">บรรณานุกรมห้องสมุด&nbsp;</h3>
+            <p class="mt-1 text-sm text-gray-500">กิจกรรมการหาหนังสือน่ารู้เกี่ยวกับสิ่งแวดล้อม&nbsp;</p>
+          </div>
+        </a>
+
+        <a href="projects.html" class="group bg-white rounded-3xl overflow-hidden border border-purple-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+          <div class="overflow-hidden">
+            <!-- เปลี่ยนเป็นรูปปกผลงานเด่น 2: images/highlight-2.jpg -->
+            <img src="images/1796363586903.jpg"
+                 alt="ออกแบบแบรนด์และโปสเตอร์" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-5">
+            <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600">สร้างสรรค์</span>
+            <h3 class="mt-3 font-medium text-lg text-gray-800">การผ่าหัวใจหมู</h3>
+            <p class="mt-1 text-sm text-gray-500">เป็นการเรียนรู้เกี่ยวกับโครงสร้างของหัวใจ</p>
+          </div>
+        </a>
+
+        <a href="projects.html" class="group bg-white rounded-3xl overflow-hidden border border-purple-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
+          <div class="overflow-hidden">
+            <!-- เปลี่ยนเป็นรูปปกผลงานเด่น 3: images/highlight-3.jpg -->
+            <img src="images/Messenger_creation_E7DD8996-E4B1-44A9-827F-E250F2FD7403.jpeg"
+                 alt="แคมเปญรณรงค์ลดขยะในโรงเรียน" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-5">
+            <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600">กิจกรรม</span>
+            <h3 class="mt-3 font-medium text-lg text-gray-800">เตรียมยา&nbsp;</h3>
+            <p class="mt-1 text-sm text-gray-500">บอกถึงคุณสมบัติของยาแต่ละชนิดและการจัดเตรียมยา</p>
+          </div>
+        </a>
+
+      </div>
+      <div class="text-center mt-10">
+        <a href="projects.html" class="text-purple-500 hover:text-pink-500 transition">ดูผลงานทั้งหมด →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="mt-20 bg-gradient-to-r from-purple-100 to-pink-100 border-t border-purple-200">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-600">
+      <p>© 2026 สโรชา มงคลโพธิ์ · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <div class="flex flex-wrap justify-center gap-4 text-purple-600">
+        <a href="index.html" class="hover:text-pink-500">หน้าแรก</a>
+        <a href="about.html" class="hover:text-pink-500">ประวัติ</a>
+        <a href="projects.html" class="hover:text-pink-500">ผลงาน</a>
+        <a href="activities.html" class="hover:text-pink-500">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-pink-500">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // เมนูมือถือ
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+    // ถ้ารูปโหลดไม่ได้ ให้แสดงพื้นหลังสีพาสเทลแทน (กันรูปแตก)
+    document.addEventListener('error', (e) => {
+      const t = e.target;
+      if (t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = '1';
+        t.src = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbcfe8"/><stop offset="1" stop-color="#ddd6fe"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/></svg>');
+      }
+    }, true);
+  </script>
+</body>
+</html>

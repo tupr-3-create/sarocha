@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ผลงานและโครงงาน | สโรชา มงคลโพธิ์</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Kanit', 'sans-serif'] } } } }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-b from-pink-50 via-white to-purple-50 text-gray-700 font-sans min-h-screen">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-purple-100">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-semibold text-lg text-purple-600">สโรชา<span class="text-pink-400">.</span>portfolio</a>
+      <nav class="hidden md:flex items-center gap-1 text-sm">
+        <a href="index.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-4 py-2 rounded-full bg-purple-100 text-purple-700 font-medium">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">ติดต่อ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden w-10 h-10 rounded-full bg-purple-100 text-purple-600 text-xl" aria-label="เปิดเมนู">☰</button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-purple-100 bg-white">
+      <nav class="flex flex-col px-4 py-2 text-sm">
+        <a href="index.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-4 py-3 rounded-xl bg-purple-100 text-purple-700 font-medium">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-12">
+    <div class="text-center mb-8">
+      <h1 class="text-4xl font-semibold text-purple-700">ผลงานและโครงงาน</h1>
+      <p class="mt-2 text-gray-500">คลิก “ดูรายละเอียด” เพื่อดูภาพขนาดใหญ่และข้อมูลเพิ่มเติม</p>
+    </div>
+
+    <!-- ===== ปุ่มกรองหมวดหมู่ ===== -->
+    <div class="flex flex-wrap justify-center gap-3 mb-10">
+      <button class="filter-btn px-6 py-2 rounded-full border border-purple-200 text-sm transition" data-filter="all">ทั้งหมด</button>
+      <button class="filter-btn px-6 py-2 rounded-full border border-purple-200 text-sm transition" data-filter="academic">วิชาการ</button>
+      <button class="filter-btn px-6 py-2 rounded-full border border-purple-200 text-sm transition" data-filter="creative">กิจกรรม/สร้างสรรค์</button>
+    </div>
+
+    <!-- ===== Grid การ์ดผลงาน ===== -->
+    <div id="projectGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- การ์ด 1 -->
+      <article class="project-card group bg-white rounded-3xl overflow-hidden border border-purple-100 shadow-sm hover:shadow-xl transition"
+        data-category="academic" data-label="วิชาการ" data-title="วิจัยพฤติกรรมการใช้โซเชียลมีเดียของวัยรุ่น" data-year="2568" data-role="หัวหน้าโครงงาน"
+        data-desc="โครงงานวิจัยเชิงสำรวจเพื่อศึกษาพฤติกรรมและผลกระทบของการใช้โซเชียลมีเดียที่มีต่อสมาธิและการเรียนของนักเรียน ม.ปลาย ออกแบบแบบสอบถาม เก็บข้อมูลจากนักเรียน 200 คน และวิเคราะห์ด้วยสถิติเชิงพรรณนา"
+        data-result="ได้รับรางวัลชนะเลิศการประกวดโครงงานวิจัยระดับโรงเรียน และนำเสนอในงานวิชาการระดับเขตพื้นที่">
+        <div class="overflow-hidden">
+          <!-- เปลี่ยนเป็นรูปปกผลงาน 1: images/project-1.jpg -->
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
+               alt="วิจัยพฤติกรรมการใช้โซเชียลมีเดีย" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600">วิชาการ</span>
+          <h3 class="mt-3 font-medium text-gray-800">วิจัยพฤติกรรมการใช้โซเชียลมีเดียของวัยรุ่น</h3>
+          <p class="mt-1 text-sm text-gray-500 line-clamp-2">สำรวจและวิเคราะห์ข้อมูลนักเรียน 200 คน</p>
+          <button class="detail-btn mt-4 px-5 py-2 rounded-full bg-purple-400 hover:bg-purple-500 text-white text-sm transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <!-- การ์ด 2 -->
+      <article class="project-card group bg-white rounded-3xl overflow-hidden border border-purple-100 shadow-sm hover:shadow-xl transition"
+        data-category="academic" data-label="วิชาการ" data-title="โครงงานวิทยาศาสตร์: สารสกัดจากธรรมชาติ" data-year="2568" data-role="สมาชิกทีม (3 คน)"
+        data-desc="ทดลองสกัดสารจากเปลือกผลไม้เหลือทิ้งเพื่อทดสอบฤทธิ์ต้านแบคทีเรียเบื้องต้น ฝึกออกแบบการทดลอง บันทึกผล และเขียนรายงานตามหลักวิทยาศาสตร์"
+        data-result="ผ่านเข้ารอบแข่งขันโครงงานวิทยาศาสตร์ระดับภูมิภาค">
+        <div class="overflow-hidden">
+          <!-- เปลี่ยนเป็นรูปปกผลงาน 2: images/project-2.jpg -->
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80"
+               alt="โครงงานวิทยาศาสตร์ในห้องปฏิบัติการ" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600">วิชาการ</span>
+          <h3 class="mt-3 font-medium text-gray-800">โครงงานวิทยาศาสตร์: สารสกัดจากธรรมชาติ</h3>
+          <p class="mt-1 text-sm text-gray-500 line-clamp-2">ทดลองสกัดสารจากเปลือกผลไม้</p>
+          <button class="detail-btn mt-4 px-5 py-2 rounded-full bg-purple-400 hover:bg-purple-500 text-white text-sm transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <!-- การ์ด 3 -->
+      <article class="project-card group bg-white rounded-3xl overflow-hidden border border-purple-100 shadow-sm hover:shadow-xl transition"
+        data-category="creative" data-label="กิจกรรม/สร้างสรรค์" data-title="แคมเปญรณรงค์ลดขยะในโรงเรียน" data-year="2567" data-role="หัวหน้าแคมเปญ"
+        data-desc="วางแผนและนำทีมนักเรียน 15 คน จัดแคมเปญ “Zero Waste School” ผลิตสื่อโปสเตอร์ คลิปสั้น และจุดคัดแยกขยะ พร้อมติดตามผลต่อเนื่อง 3 เดือน"
+        data-result="ปริมาณขยะพลาสติกในโรงเรียนลดลงกว่า 30% และได้รับคัดเลือกเป็นโครงการต้นแบบ">
+        <div class="overflow-hidden">
+          <!-- เปลี่ยนเป็นรูปปกผลงาน 3: images/project-3.jpg -->
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80"
+               alt="แคมเปญรณรงค์ลดขยะ" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="mt-3 font-medium text-gray-800">แคมเปญรณรงค์ลดขยะในโรงเรียน</h3>
+          <p class="mt-1 text-sm text-gray-500 line-clamp-2">นำทีม 15 คน ลดขยะพลาสติกได้กว่า 30%</p>
+          <button class="detail-btn mt-4 px-5 py-2 rounded-full bg-pink-400 hover:bg-pink-500 text-white text-sm transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <!-- การ์ด 4 -->
+      <article class="project-card group bg-white rounded-3xl overflow-hidden border border-purple-100 shadow-sm hover:shadow-xl transition"
+        data-category="creative" data-label="กิจกรรม/สร้างสรรค์" data-title="ออกแบบแบรนด์และโปสเตอร์งานกีฬาสี" data-year="2567" data-role="ผู้ออกแบบหลัก"
+        data-desc="ออกแบบอัตลักษณ์ภาพ โลโก้ และชุดโปสเตอร์ประชาสัมพันธ์งานกีฬาสีประจำปี โดยกำหนดโทนสี ฟอนต์ และคอนเซ็ปต์ให้สอดคล้องกันทุกสื่อ ทั้งออนไลน์และออฟไลน์"
+        data-result="สื่อถูกใช้จริงทั้งงาน และยอดการรับชมโพสต์ประชาสัมพันธ์เพิ่มขึ้นจากปีก่อน 2 เท่า">
+        <div class="overflow-hidden">
+          <!-- เปลี่ยนเป็นรูปปกผลงาน 4: images/project-4.jpg -->
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=800&q=80"
+               alt="งานออกแบบแบรนด์และโปสเตอร์" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="mt-3 font-medium text-gray-800">ออกแบบแบรนด์และโปสเตอร์งานกีฬาสี</h3>
+          <p class="mt-1 text-sm text-gray-500 line-clamp-2">อัตลักษณ์ภาพและสื่อประชาสัมพันธ์</p>
+          <button class="detail-btn mt-4 px-5 py-2 rounded-full bg-pink-400 hover:bg-pink-500 text-white text-sm transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <!-- การ์ด 5 -->
+      <article class="project-card group bg-white rounded-3xl overflow-hidden border border-purple-100 shadow-sm hover:shadow-xl transition"
+        data-category="academic" data-label="วิชาการ" data-title="เว็บแอปจัดการงานกลุ่มสำหรับนักเรียน" data-year="2568" data-role="ผู้พัฒนา"
+        data-desc="พัฒนาเว็บไซต์ช่วยจัดตารางงานกลุ่ม ติดตามสถานะงาน และแจ้งเตือนกำหนดส่ง ด้วย HTML, CSS และ JavaScript เบื้องต้น โดยเริ่มจากสำรวจปัญหาของเพื่อนในห้อง"
+        data-result="เพื่อนร่วมชั้น 40 คนใช้งานจริงในรายวิชาโครงงาน">
+        <div class="overflow-hidden">
+          <!-- เปลี่ยนเป็นรูปปกผลงาน 5: images/project-5.jpg -->
+          <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=800&q=80"
+               alt="เว็บแอปจัดการงานกลุ่ม" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600">วิชาการ</span>
+          <h3 class="mt-3 font-medium text-gray-800">เว็บแอปจัดการงานกลุ่มสำหรับนักเรียน</h3>
+          <p class="mt-1 text-sm text-gray-500 line-clamp-2">ติดตามงานและแจ้งเตือนกำหนดส่ง</p>
+          <button class="detail-btn mt-4 px-5 py-2 rounded-full bg-purple-400 hover:bg-purple-500 text-white text-sm transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+      <!-- การ์ด 6 -->
+      <article class="project-card group bg-white rounded-3xl overflow-hidden border border-purple-100 shadow-sm hover:shadow-xl transition"
+        data-category="creative" data-label="กิจกรรม/สร้างสรรค์" data-title="พอดแคสต์ “เสียงของเด็ก ม.ปลาย”" data-year="2568" data-role="ผู้ผลิตและพิธีกร"
+        data-desc="ผลิตพอดแคสต์เล่าประสบการณ์การเตรียมตัวเข้ามหาวิทยาลัย สัมภาษณ์รุ่นพี่และครู ตั้งแต่เขียนสคริปต์ บันทึกเสียง ตัดต่อ จนถึงเผยแพร่ผ่านแพลตฟอร์มออนไลน์"
+        data-result="เผยแพร่แล้ว 12 ตอน มีผู้ฟังสะสมกว่า 3,000 ครั้ง">
+        <div class="overflow-hidden">
+          <!-- เปลี่ยนเป็นรูปปกผลงาน 6: images/project-6.jpg -->
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=80"
+               alt="พอดแคสต์เสียงของเด็ก ม.ปลาย" class="w-full aspect-video object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-5">
+          <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-600">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="mt-3 font-medium text-gray-800">พอดแคสต์ “เสียงของเด็ก ม.ปลาย”</h3>
+          <p class="mt-1 text-sm text-gray-500 line-clamp-2">เล่าประสบการณ์เตรียมตัวเข้ามหาวิทยาลัย</p>
+          <button class="detail-btn mt-4 px-5 py-2 rounded-full bg-pink-400 hover:bg-pink-500 text-white text-sm transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- ================= MODAL รายละเอียดผลงาน ================= -->
+  <div id="modal" class="hidden fixed inset-0 z-50 bg-purple-900/60 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[92vh] overflow-y-auto shadow-2xl relative">
+      <button id="modalClose" class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-white/90 text-purple-600 text-2xl shadow" aria-label="ปิด">&times;</button>
+      <!-- รูปใน Modal จะดึงมาจากรูปปกของการ์ดโดยอัตโนมัติ (ไม่ต้องแก้ตรงนี้) -->
+      <img id="mImg" src="" alt="" class="w-full aspect-video object-cover rounded-t-3xl">
+      <div class="p-6 md:p-8">
+        <span id="mLabel" class="text-xs px-3 py-1 rounded-full bg-purple-100 text-purple-600"></span>
+        <h3 id="mTitle" class="mt-3 text-2xl font-semibold text-purple-700"></h3>
+        <div class="mt-2 flex flex-wrap gap-4 text-sm text-gray-500">
+          <span>📅 ปี <b id="mYear" class="text-gray-700"></b></span>
+          <span>👤 บทบาท: <b id="mRole" class="text-gray-700"></b></span>
+        </div>
+        <p id="mDesc" class="mt-5 leading-relaxed text-gray-600"></p>
+        <div class="mt-5 p-4 rounded-2xl bg-gradient-to-r from-pink-50 to-purple-50 border border-purple-100">
+          <p class="text-sm font-medium text-purple-700">🏆 ผลลัพธ์</p>
+          <p id="mResult" class="text-sm text-gray-600 mt-1"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="mt-20 bg-gradient-to-r from-purple-100 to-pink-100 border-t border-purple-200">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-600">
+      <p>© 2026 สโรชา มงคลโพธิ์ · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <div class="flex flex-wrap justify-center gap-4 text-purple-600">
+        <a href="index.html" class="hover:text-pink-500">หน้าแรก</a>
+        <a href="about.html" class="hover:text-pink-500">ประวัติ</a>
+        <a href="projects.html" class="hover:text-pink-500">ผลงาน</a>
+        <a href="activities.html" class="hover:text-pink-500">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-pink-500">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // เมนูมือถือ
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // ---------- ตัวกรองหมวดหมู่ ----------
+    const ACTIVE = ['bg-purple-400', 'text-white', 'border-purple-400'];
+    const IDLE = ['bg-white', 'text-purple-600'];
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+
+    function setFilter(f) {
+      filterBtns.forEach(b => {
+        const on = b.dataset.filter === f;
+        ACTIVE.forEach(c => b.classList.toggle(c, on));
+        IDLE.forEach(c => b.classList.toggle(c, !on));
+      });
+      cards.forEach(card => {
+        card.classList.toggle('hidden', f !== 'all' && card.dataset.category !== f);
+      });
+    }
+    filterBtns.forEach(b => b.addEventListener('click', () => setFilter(b.dataset.filter)));
+    setFilter('all');
+
+    // ---------- Modal ----------
+    const modal = document.getElementById('modal');
+    function openModal(card) {
+      const img = card.querySelector('img');
+      document.getElementById('mImg').src = img.src.replace('w=800', 'w=1400');
+      document.getElementById('mImg').alt = img.alt;
+      document.getElementById('mLabel').textContent = card.dataset.label;
+      document.getElementById('mTitle').textContent = card.dataset.title;
+      document.getElementById('mYear').textContent = card.dataset.year;
+      document.getElementById('mRole').textContent = card.dataset.role;
+      document.getElementById('mDesc').textContent = card.dataset.desc;
+      document.getElementById('mResult').textContent = card.dataset.result;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    cards.forEach(card => {
+      card.querySelector('.detail-btn').addEventListener('click', () => openModal(card));
+      card.querySelector('img').addEventListener('click', () => openModal(card));
+      card.querySelector('img').classList.add('cursor-pointer');
+    });
+    document.getElementById('modalClose').addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+    // รูปโหลดไม่ได้ -> แสดงพื้นหลังพาสเทลแทน
+    document.addEventListener('error', (e) => {
+      const t = e.target;
+      if (t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = '1';
+        t.src = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbcfe8"/><stop offset="1" stop-color="#ddd6fe"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/></svg>');
+      }
+    }, true);
+  </script>
+</body>
+</html>

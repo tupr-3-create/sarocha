@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ | สโรชา มงคลโพธิ์</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Kanit', 'sans-serif'] } } } }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-b from-pink-50 via-white to-purple-50 text-gray-700 font-sans min-h-screen">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-purple-100">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-semibold text-lg text-purple-600">สโรชา<span class="text-pink-400">.</span>portfolio</a>
+      <nav class="hidden md:flex items-center gap-1 text-sm">
+        <a href="index.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100 transition">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" class="px-4 py-2 rounded-full bg-purple-100 text-purple-700 font-medium">ติดต่อ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden w-10 h-10 rounded-full bg-purple-100 text-purple-600 text-xl" aria-label="เปิดเมนู">☰</button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-purple-100 bg-white">
+      <nav class="flex flex-col px-4 py-2 text-sm">
+        <a href="index.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-3 rounded-xl text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" class="px-4 py-3 rounded-xl bg-purple-100 text-purple-700 font-medium">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-12">
+    <div class="text-center mb-12">
+      <h1 class="text-4xl font-semibold text-purple-700">ติดต่อฉัน</h1>
+      <p class="mt-2 text-gray-500">ยินดีให้ข้อมูลเพิ่มเติมหรือนัดสัมภาษณ์ค่ะ</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- ===== ช่องทางติดต่อ ===== -->
+      <section class="space-y-5">
+        <!-- แก้ข้อมูลติดต่อทั้งหมดตามจริง -->
+        <a href="mailto:saroja.m@example.com" class="flex items-center gap-4 bg-white rounded-2xl p-5 border border-purple-100 shadow-sm hover:shadow-lg transition">
+          <span class="w-12 h-12 rounded-2xl bg-purple-100 flex items-center justify-center text-2xl">✉️</span>
+          <div><p class="text-xs text-gray-400">อีเมล</p><p class="font-medium">saroja.m@example.com</p></div>
+        </a>
+        <a href="tel:0800000000" class="flex items-center gap-4 bg-white rounded-2xl p-5 border border-purple-100 shadow-sm hover:shadow-lg transition">
+          <span class="w-12 h-12 rounded-2xl bg-pink-100 flex items-center justify-center text-2xl">📞</span>
+          <div><p class="text-xs text-gray-400">เบอร์โทรศัพท์</p><p class="font-medium">080-000-0000</p></div>
+        </a>
+        <div class="flex items-center gap-4 bg-white rounded-2xl p-5 border border-purple-100 shadow-sm">
+          <span class="w-12 h-12 rounded-2xl bg-purple-100 flex items-center justify-center text-2xl">💬</span>
+          <div><p class="text-xs text-gray-400">Line ID</p><p class="font-medium">@saroja.m</p></div>
+        </div>
+        <div class="flex items-center gap-4 bg-white rounded-2xl p-5 border border-purple-100 shadow-sm">
+          <span class="w-12 h-12 rounded-2xl bg-pink-100 flex items-center justify-center text-2xl">📷</span>
+          <div><p class="text-xs text-gray-400">Instagram</p><p class="font-medium">@saroja.m</p></div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-pink-100 shadow-sm text-center">
+          <p class="font-medium text-purple-700 mb-3">สแกน QR Code เพื่อเพิ่มเพื่อนใน Line</p>
+          <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png -->
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&color=7e22ce&bgcolor=ffffff&data=https://line.me/ti/p/~saroja.m"
+               alt="QR Code Line" class="w-44 aspect-square object-cover mx-auto rounded-2xl border-4 border-purple-100">
+          <p class="text-xs text-gray-400 mt-2">QR ตัวอย่าง (สแกนแล้วยังไม่ใช่บัญชีจริง)</p>
+        </div>
+      </section>
+
+      <!-- ===== ฟอร์ม + รูป ===== -->
+      <section class="space-y-6">
+        <!-- เปลี่ยนเป็นรูปประกอบหน้าติดต่อ: images/contact.jpg -->
+        <img src="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?auto=format&fit=crop&w=800&q=80"
+             alt="ภาพประกอบการติดต่อ" class="w-full aspect-video object-cover rounded-3xl shadow-lg border-4 border-white">
+
+        <form id="contactForm" class="bg-white rounded-3xl p-6 md:p-8 border border-purple-100 shadow-sm space-y-4">
+          <h2 class="text-xl font-medium text-purple-700">ส่งข้อความถึงฉัน</h2>
+          <div>
+            <label for="name" class="text-sm text-gray-500">ชื่อ</label>
+            <input id="name" type="text" required placeholder="ชื่อ-นามสกุลของคุณ" class="mt-1 w-full px-4 py-3 rounded-xl border border-purple-200 focus:outline-none focus:ring-2 focus:ring-pink-300">
+          </div>
+          <div>
+            <label for="email" class="text-sm text-gray-500">อีเมล</label>
+            <input id="email" type="email" required placeholder="you@example.com" class="mt-1 w-full px-4 py-3 rounded-xl border border-purple-200 focus:outline-none focus:ring-2 focus:ring-pink-300">
+          </div>
+          <div>
+            <label for="message" class="text-sm text-gray-500">ข้อความ</label>
+            <textarea id="message" rows="5" required placeholder="พิมพ์ข้อความที่นี่..." class="mt-1 w-full px-4 py-3 rounded-xl border border-purple-200 focus:outline-none focus:ring-2 focus:ring-pink-300"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3 rounded-full bg-gradient-to-r from-pink-400 to-purple-400 hover:from-pink-500 hover:to-purple-500 text-white font-medium shadow-lg shadow-purple-200 transition">ส่งข้อความ</button>
+          <p id="formMsg" class="hidden text-center text-sm text-purple-600 bg-purple-50 rounded-xl py-3">ขอบคุณค่ะ! กำลังเปิดโปรแกรมอีเมลของคุณเพื่อส่งข้อความ 💌</p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="mt-20 bg-gradient-to-r from-purple-100 to-pink-100 border-t border-purple-200">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-600">
+      <p>© 2026 สโรชา มงคลโพธิ์ · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <div class="flex flex-wrap justify-center gap-4 text-purple-600">
+        <a href="index.html" class="hover:text-pink-500">หน้าแรก</a>
+        <a href="about.html" class="hover:text-pink-500">ประวัติ</a>
+        <a href="projects.html" class="hover:text-pink-500">ผลงาน</a>
+        <a href="activities.html" class="hover:text-pink-500">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-pink-500">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // ฟอร์ม: ไม่มี backend จึงเปิดโปรแกรมอีเมลพร้อมข้อความที่กรอกไว้ (เปลี่ยนอีเมลปลายทางตรงนี้)
+    const TO_EMAIL = 'saroja.m@example.com';
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const msg = document.getElementById('message').value;
+      const subject = encodeURIComponent('ติดต่อผ่านเว็บไซต์ Portfolio จาก ' + name);
+      const body = encodeURIComponent(msg + '\n\n— ' + name + ' (' + email + ')');
+      document.getElementById('formMsg').classList.remove('hidden');
+      window.location.href = 'mailto:' + TO_EMAIL + '?subject=' + subject + '&body=' + body;
+    });
+
+    document.addEventListener('error', (e) => {
+      const t = e.target;
+      if (t.tagName === 'IMG' && !t.dataset.fb) {
+        t.dataset.fb = '1';
+        t.src = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbcfe8"/><stop offset="1" stop-color="#ddd6fe"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/></svg>');
+      }
+    }, true);
+  </script>
+</body>
+</html>
